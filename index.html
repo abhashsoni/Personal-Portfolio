@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Abhash Soni | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar">
+    <div class="logo">Abhash Soni</div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="menu-icon" onclick="toggleMenu()">☰</div>
+</nav>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-content">
+        <div class="text-content">
+            <h1>Hello, I'm <span>Abhash Soni</span></h1>
+            <h2>Python & Flask Developer</h2>
+            <p>I build modern, responsive and scalable web applications.</p>
+            <a href="#projects" class="btn">View Projects</a>
+        </div>
+
+        <div class="image-content">
+            <img src="{{ url_for('static', filename='profile.jpg') }}" alt="Abhash Soni">
+        </div>
+    </div>
+</section>
+
+<!-- About -->
+<section id="about">
+    <h2>About Me</h2>
+    <p>
+        Passionate developer with strong foundation in Python, OOP,
+        Data Structures, and full-stack web development using Flask.
+        I enjoy solving real-world problems through clean and efficient code.
+    </p>
+</section>
+
+<!-- Projects -->
+<section id="projects">
+    <h2>Featured Project</h2>
+
+    <div class="project-container">
+        <div class="project-card">
+            <h3>Sales Management System</h3>
+            <p>
+                A Python-based Sales Management system built using CSV data processing,
+                analysis and structured backend logic.
+            </p>
+
+            <a href="https://github.com/abhashsoni/Sales-Management"
+               target="_blank"
+               class="project-btn">
+               View on GitHub 🚀
+            </a>
+        </div>
+    </div>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2>Contact Me</h2>
+
+    <button class="btn" onclick="showNumber()">Click to View Contact</button>
+
+    <p id="phone" class="hidden">
+        📞 <a href="tel:7649852408">7649852408</a>
+    </p>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>© 2026 Abhash Soni | Built with Flask</p>
+</footer>
+
+<script>
+function toggleMenu() {
+    document.getElementById("navLinks").classList.toggle("active");
+}
+
+function showNumber() {
+    document.getElementById("phone").classList.toggle("show");
+}
+</script>
+
+</body>
+</html>
